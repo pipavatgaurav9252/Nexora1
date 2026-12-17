@@ -1,0 +1,93 @@
+
+/* =========================
+   HEADER
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    width: 100%;
+    background: #ffffff;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    max-width: 1400px;
+    width: 92%;
+    min-height: 85px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+
+.logo img {
+    width: 180px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+}
+
+/* NAVIGATION */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #1e293b;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+.nav-link:hover {
+    color: #6d28d9;
+}
+
+/* UNDERLINE EFFECT */
+
+.nav-link:not(.login-btn)::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -7px;
+    background: linear-gradient(90deg, #7c3aed, #2563eb);
+    transition: 0.3s;
+}
+
+.nav-link:not(.login-btn):hover::after {
+    width: 100%;
+}
+
+/* LOGIN BUTTON */
+
+.login-btn {
+    background: linear-gradient(135deg, #7c3aed, #2563eb);
+    color: white;
+    padding: 11px 25px;
+    border-radius: 8px;
+}
+
+.login-btn:hover {
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(109, 40, 217, 0.3);
+}
+

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ragistrestion </title>
+    <link rel="stylesheet" href="../css/registration.css">
+    <link rel="stylesheet" href="../css/styel.css">
+</head>
+<body>
+    
+<section class="registration-section">
+
+    <div class="registration-container">
+
+        <h1 class="registration-title">Welcome to Nexora</h1>
+        <p class="registration-subtitle">Create your new account</p>
+
+        <form id="registration-form" class="registration-form">
+
+            <!-- ID -->
+            <div class="registration-group">
+                <label for="user-id">User ID</label>
+                <input
+                    type="text"
+                    id="user-id"
+                    name="userId"
+                    placeholder="Enter your ID..."
+                    required
+                >
+            </div>
+
+            <!-- NAME -->
+            <div class="registration-group">
+                <label for="name">Full Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name..."
+                    autocomplete="name"
+                    required
+                >
+            </div>
+
+   
+
+            <!-- MOBILE NUMBER -->
+            <div class="registration-group">
+                <label for="mobile">Mobile Number</label>
+                <input
+                    type="tel"
+                    id="mobile"
+                    name="mobile"
+                    placeholder="Enter your mobile number..."
+                    autocomplete="tel"
+                    pattern="[0-9]{10}"
+                    maxlength="10"
+                    required
+                >
+            </div>
+
+            <!-- EMAIL -->
+            <div class="registration-group">
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email..."
+                    autocomplete="email"
+                    required
+                >
+            </div>
+
+            <!-- REGISTER BUTTON -->
+            <div class="registration-button-group">
+                <button type="submit" class="registration-submit-btn">
+                    Create Account
+                </button>
+            </div>
+
+            <!-- LOGIN LINK -->
+            <div class="registration-login-link">
+                <p>
+                    Already have an account?
+                    <a href="./login.html">Login</a>
+                </p>
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+
+</body>
+</html>
