@@ -1,0 +1,144 @@
+
+
+#container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 10px 20px;
+}
+/* PRODUCT CARD */
+
+.product-card {
+    width: 280px;
+    min-width: 280px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    font-family: Arial, sans-serif;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+    border-color: #6366f1;
+}
+
+/* PRODUCT IMAGE */
+
+.product-image {
+    width: 100%;
+    height: 150px;
+    padding: 20px;
+    background: #f8fafc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.08);
+}
+
+/* PRODUCT INFO */
+
+.product-info {
+    padding: 18px;
+}
+
+/* CATEGORY */
+
+.product-category {
+    display: inline-block;
+    padding: 6px 11px;
+    background: #eef2ff;
+    color: #4f46e5;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+/* TITLE */
+
+.product-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #111827;
+    line-height: 1.5;
+    height: 48px;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+/* RATING */
+
+.product-rating {
+    font-size: 13px;
+    color: #f59e0b;
+    margin-bottom: 14px;
+}
+
+.product-rating span {
+    color: #6b7280;
+    margin-left: 4px;
+}
+
+/* PRICE */
+
+.product-price {
+    font-size: 16px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 18px;
+}
+
+/* BUTTONS */
+
+.product-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.product-buttons button {
+    flex: 1;
+    padding: 11px 8px;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* ADD TO CART */
+
+.add-cart {
+    background: #111827;
+    color: #ffffff;
+}
+
+.add-cart:hover {
+    background: #374151;
+}
+
+/* BUY NOW */
+
+.buy-now {
+    background: #4f46e5;
+    color: #ffffff;
+}
+
+.buy-now:hover {
+    background: #3730a3;
+}
+
