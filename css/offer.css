@@ -8,18 +8,16 @@ body {
 /* Offer Section */
 
 .offer-section {
-    width: 90%;
+    width: 95%;
     max-height: 250px;
     margin: 60px auto;
     padding: 35px 45px;
     box-sizing: border-box;
-
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
     gap: 30px;
-
     background: linear-gradient(120deg, #757f96, #303041);
     border-radius: 20px;
     overflow: hidden;
@@ -98,14 +96,11 @@ body {
     align-items: center;
     gap: 12px;
     padding: 13px 22px;
-
     background: white;
     color: #312e81;
-
     text-decoration: none;
     font-size: 13px;
     font-weight: 700;
-
     border-radius: 7px;
     transition: 0.3s;
 }
@@ -121,7 +116,6 @@ body {
     width: 40%;
     height: 200px;
     position: relative;
-
     display: flex;
     align-items: center;
     justify-content: center;

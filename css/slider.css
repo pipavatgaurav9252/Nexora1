@@ -1,9 +1,11 @@
 
-/* Slider Section */
+/* ==============================
+   PROFESSIONAL SLIDER SECTION
+============================== */
 
 .slider-section {
     width: 100%;
-   
+    padding: 30px 20px;
     background: #f8fafc;
 }
 
@@ -11,14 +13,12 @@
 
 .slider-container {
     width: 100%;
-    max-width: 1250px;
-    height: 400px;
+    max-width: 1400px;
+    height: 300px;
     margin: auto;
     position: relative;
     overflow: hidden;
-   
-    background: #e2e8f0;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    border-radius: 12px;
 }
 
 /* Slider Image */
@@ -26,9 +26,10 @@
 .slider-image {
     width: 100%;
     height: 100%;
-    object-fit: cover;
     display: block;
-    transition: opacity 0.4s ease;
+    object-fit: cover;
+    object-position: center;
+    transition: opacity 0.5s ease-in-out;
 }
 
 /* Slider Buttons */
@@ -37,36 +38,65 @@
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-    width: 48px;
-    height: 48px;
-    border: none;
-    border-radius: 50%;
-    background: rgba(255, 255, 255, 0.9);
-    color: #111827;
-    font-size: 22px;
-    cursor: pointer;
-    transition: 0.3s ease;
+
+    width: 52px;
+    height: 52px;
+
     display: flex;
     align-items: center;
     justify-content: center;
+
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+
+    color: #111827;
+    font-size: 24px;
+    font-weight: bold;
+
+    cursor: pointer;
+    z-index: 5;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
 }
 
 /* Previous Button */
 
 .prev-btn {
-    left: 20px;
+    left: 22px;
 }
 
 /* Next Button */
 
 .next-btn {
-    right: 20px;
+    right: 22px;
 }
 
-/* Button Hover */
+/* Hover Effect */
 
 .slider-btn:hover {
     background: #4f46e5;
     color: #ffffff;
+    border-color: #4f46e5;
     transform: translateY(-50%) scale(1.1);
+    box-shadow: 0 6px 20px rgba(79, 70, 229, 0.35);
 }
+
+/* Active Effect */
+
+.slider-btn:active {
+    transform: translateY(-50%) scale(0.95);
+}
+
+/* Focus Accessibility */
+
+.slider-btn:focus-visible {
+    outline: 3px solid #818cf8;
+    outline-offset: 4px;
+}
+
+
+

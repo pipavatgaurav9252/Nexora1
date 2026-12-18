@@ -16,7 +16,7 @@
         <h1 class="registration-title">Welcome to Nexora</h1>
         <p class="registration-subtitle">Create your new account</p>
 
-        <form id="registration-form" class="registration-form">
+        <form id="registration_form" class="registration-form">
 
             <!-- ID -->
             <div class="registration-group">
@@ -45,20 +45,7 @@
 
    
 
-            <!-- MOBILE NUMBER -->
-            <div class="registration-group">
-                <label for="mobile">Mobile Number</label>
-                <input
-                    type="tel"
-                    id="mobile"
-                    name="mobile"
-                    placeholder="Enter your mobile number..."
-                    autocomplete="tel"
-                    pattern="[0-9]{10}"
-                    maxlength="10"
-                    required
-                >
-            </div>
+          
 
             <!-- EMAIL -->
             <div class="registration-group">
@@ -69,6 +56,21 @@
                     name="email"
                     placeholder="Enter your email..."
                     autocomplete="email"
+                    required
+                >
+            </div>
+
+              <!-- MOBILE NUMBER -->
+            <div class="registration-group">
+                <label for="password">set password</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Enter your  password..."
+                    autocomplete="tel"
+                    pattern="[0-9]{10}"
+                    maxlength="10"
                     required
                 >
             </div>
@@ -93,6 +95,7 @@
     </div>
 
 </section>
-
+<script src="../js/ragistrestion.js"></script>
 </body>
+
 </html>
