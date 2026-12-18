@@ -1,0 +1,167 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* Offer Section */
+
+.offer-section {
+    width: 90%;
+    max-height: 250px;
+    margin: 60px auto;
+    padding: 35px 45px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+
+    background: linear-gradient(120deg, #757f96, #303041);
+    border-radius: 20px;
+    overflow: hidden;
+    color: white;
+}
+
+/* Left Content */
+
+.offer-content {
+    width: 55%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 35px;
+}
+
+/* Discount */
+
+.offer-discount {
+    flex-shrink: 0;
+}
+
+.offer-discount h1 {
+    font-size: 22px;
+    color: #c7d2fe;
+    margin: 0;
+}
+
+.discount-value {
+    display: flex;
+    flex-direction: column;
+}
+
+.discount-number {
+    font-size: 75px;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #ffffff;
+}
+
+.discount-text {
+    font-size: 25px;
+    font-weight: 800;
+    color: #a5b4fc;
+}
+
+/* Details */
+
+.offer-details {
+    max-width: 320px;
+}
+
+.offer-tag {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #c4b5fd;
+    font-weight: 700;
+}
+
+.offer-details h2 {
+    font-size: 27px;
+    margin: 12px 0;
+}
+
+.offer-details p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #cbd5e1;
+    margin-bottom: 22px;
+}
+
+/* Button */
+
+.offer-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 22px;
+
+    background: white;
+    color: #312e81;
+
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.offer-btn:hover {
+    background: #c4b5fd;
+    transform: translateY(-3px);
+}
+
+/* Image */
+
+.offer-image {
+    width: 40%;
+    height: 200px;
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.offer-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 15px 20px rgba(0, 0, 0, 0.3));
+}
+
+/* Circle */
+
+.offer-circle {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+
+    background: #facc15;
+    color: #111827;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    transform: rotate(12deg);
+}
+
+.offer-circle span {
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.offer-circle strong {
+    font-size: 24px;
+    font-weight: 900;
+}

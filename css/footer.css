@@ -1,0 +1,177 @@
+/* Main Footer */
+
+.main-footer {
+    width: 100%;
+    background: #111827;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    margin-top: 80px;
+    padding-top: 65px;
+}
+
+/* Footer Container */
+
+.footer-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 45px;
+    padding-bottom: 55px;
+}
+
+/* Brand */
+
+.footer-brand {
+    width: 28%;
+}
+
+.footer-brand img {
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+}
+
+.footer-tagline {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 600;
+    margin: 18px 0 12px;
+}
+
+.footer-description {
+    color: #9ca3af;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 280px;
+}
+
+/* Footer Columns */
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.footer-column h3 {
+    font-size: 17px;
+    color: #ffffff;
+    margin: 0 0 8px;
+    font-weight: 600;
+}
+
+.footer-column a {
+    text-decoration: none;
+    color: #9ca3af;
+    font-size: 14px;
+    transition: 0.3s ease;
+    width: fit-content;
+}
+
+.footer-column a:hover {
+    color: #818cf8;
+    transform: translateX(5px);
+}
+
+/* Social Section */
+
+.footer-social {
+    width: 25%;
+}
+
+.footer-social > p {
+    color: #9ca3af;
+    font-size: 13px;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Social Icons */
+
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 5px 0 20px;
+}
+
+.social-icons a {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #1f2937;
+    border: 1px solid #374151;
+    border-radius: 50%;
+    color: #ffffff;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+    background: #6366f1;
+    border-color: #6366f1;
+    color: #ffffff;
+    transform: translateY(-5px);
+}
+
+/* App Download */
+
+.app-download {
+    margin-top: 5px;
+}
+
+.app-download h3 {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.app-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.app-buttons a img {
+    width: 145px;
+    height: 43px;
+    object-fit: contain;
+    display: block;
+}
+
+/* Footer Bottom */
+
+.footer-bottom {
+    width: 90%;
+    margin: auto;
+    padding: 22px 0;
+    border-top: 1px solid #374151;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-bottom p {
+    color: #9ca3af;
+    font-size: 13px;
+    margin: 0;
+}
+
+.footer-bottom-links {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-bottom-links a {
+    text-decoration: none;
+    color: #9ca3af;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.footer-bottom-links a:hover {
+    color: #818cf8;
+}

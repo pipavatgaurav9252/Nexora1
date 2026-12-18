@@ -3,20 +3,20 @@
 
 .slider-section {
     width: 100%;
-    padding: 40px 0;
+   
     background: #f8fafc;
 }
 
 /* Slider Container */
 
 .slider-container {
-    width: 90%;
+    width: 100%;
     max-width: 1250px;
-    height: 500px;
+    height: 400px;
     margin: auto;
     position: relative;
     overflow: hidden;
-    border-radius: 15px;
+   
     background: #e2e8f0;
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
 }
